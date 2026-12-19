@@ -1,0 +1,17 @@
+# Discord webhook URL for bounty announcements (leave empty to disable)
+discord-webhook-url: ""
+# Minimum bounty amount
+min-amount: 100
+# Tax rate taken from bounty when claimed (0.0 - 1.0)
+tax-rate: 0.0
+messages:
+  prefix: "&8[&6通緝&8] &r"
+  set: "&e%player% &f懸賞 &c%target% &f金額 &6%amount%&f，誰能拿下他的人頭？"
+  claimed: "&e%killer% &f擊殺了被通緝的 &c%target%&f，獲得賞金 &6%amount%&f！"
+  not-enough: "&c你的餘額不足。"
+  self: "&c不能懸賞自己。"
+  too-small: "&c懸賞金額至少 %min%。"
+  usage: "&f用法：/bounty set <玩家> <金額> | /bounty list"
+  list-empty: "&f目前沒有通緝令。"
+  list-header: "&6=== 通緝令 ==="
+  list-entry: "&c%target% &f- 賞金 &6%amount%"
