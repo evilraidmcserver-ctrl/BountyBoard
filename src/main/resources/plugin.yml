@@ -3,7 +3,7 @@ version: 1.0.4
 main: me.apoy.bounty.BountyBoardPlugin
 api-version: '1.21.4'
 folia-supported: true
-author: APOY2623
+author: tsukieru
 description: Player bounty system with Discord webhook notifications.
 softdepend: [Vault]
 commands:
