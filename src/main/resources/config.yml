@@ -2,7 +2,11 @@
 discord-webhook-url: ""
 # Minimum bounty amount
 min-amount: 100
-# Tax rate taken from bounty when claimed (0.0 - 1.0)
+# Maximum bounty amount (single set and total per target; hard-capped at 100,000,000)
+max-amount: 1000000
+# Cooldown between /bounty set uses, in seconds (0 disables; bounty.admin bypasses)
+set-cooldown-seconds: 30
+# Tax rate taken from bounty when claimed (clamped to 0.0 - 1.0)
 tax-rate: 0.0
 messages:
   prefix: "&8[&6通緝&8] &r"
@@ -11,6 +15,11 @@ messages:
   not-enough: "&c你的餘額不足。"
   self: "&c不能懸賞自己。"
   too-small: "&c懸賞金額至少 %min%。"
+  too-large: "&c懸賞金額不可超過 %max%。"
+  no-permission: "&c你沒有權限使用通緝指令。"
+  economy-unavailable: "&c經濟系統目前不可用，無法懸賞。"
+  cooldown: "&c懸賞冷卻中，請再等 %seconds% 秒。"
+  claim-failed: "&c賞金發放失敗，通緝令已保留，請聯絡管理員。"
   usage: "&f用法：/bounty set <玩家> <金額> | /bounty list"
   list-empty: "&f目前沒有通緝令。"
   list-header: "&6=== 通緝令 ==="

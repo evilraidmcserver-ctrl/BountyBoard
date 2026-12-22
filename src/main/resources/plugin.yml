@@ -1,8 +1,7 @@
 name: BountyBoard
-version: 1.0.4
+version: 1.0.5
 main: me.apoy.bounty.BountyBoardPlugin
 api-version: '1.21.4'
-folia-supported: true
 author: tsukieru
 description: Player bounty system with Discord webhook notifications.
 softdepend: [Vault]
@@ -13,6 +12,8 @@ commands:
     aliases: [wanted]
 permissions:
   bounty.use:
+    description: Use /bounty set and /bounty list
     default: true
   bounty.admin:
+    description: Administer bounties (implies bounty.use, bypasses set cooldown)
     default: op
